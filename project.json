@@ -1,0 +1,20 @@
+{
+  "overview": "Cafe Noir is a dark-themed coffee shop showcase website with animated hero, signature menu cards for Espresso, Cappuccino, and Cold Brew, and an About section — all styled in deep black with smooth Framer Motion animations.",
+  "features": [
+    "Dark-themed navbar with Cafe Noir branding and navigation links",
+    "Animated hero section with fade-in headline and 'Explore Menu' CTA",
+    "Signature menu showcase with hover-animated cards for Espresso, Cappuccino, and Cold Brew",
+    "About Us section with brand story description",
+    "Fully responsive layout for mobile, tablet, and desktop"
+  ],
+  "category": "showcase",
+  "tags": [
+    "coffee",
+    "cafe",
+    "dark-theme",
+    "landing-page",
+    "framer-motion",
+    "animations"
+  ],
+  "last_updated": "2026-04-13T15:41:34.772Z"
+}
